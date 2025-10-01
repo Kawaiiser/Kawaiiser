@@ -1,4 +1,12 @@
-## Hi there 👋
+# About Me
+Hello, my name is Cesar Meza, I am a Computer Science major at the University of Texas Rio Grande Valley. I hope to build a strong understanding on coding, programming, and software development, as well as building strong relationships with peers and colleagues. My interests include video games, video editing, and video watching.
+
+## Contact Info
+Gmail: cesarema3467@gmail.com
+LinkedIn: https://www.linkedin.com/in/cesar-meza-aleman-688937383/
+
+## Programming Languages
+Some of the programming languages that I am eager to learn include but are not limited to: C#, Python, and JavaScript.
 
 <!--
 **Kawaiiser/Kawaiiser** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
